@@ -5,12 +5,12 @@ if (localStorage.getItem("loggedIn") !== "true") {
 
 // Danh sách sản phẩm mặc định (dùng ảnh nội bộ)
 let products = JSON.parse(localStorage.getItem("products")) || [
-  { name: "Rau muống", price: 15000, image: "images/raumuong.jpg" },
-  { name: "Rau cải", price: 18000, image: "images/raucai.jpg" },
-  { name: "Rau dền", price: 16000, image: "images/rauden.jpg" },
-  { name: "Dưa hấu", price: 25000, image: "images/duahau.jpg" },
-  { name: "Táo", price: 30000, image: "images/tao.jpg" },
-  { name: "Cam", price: 28000, image: "images/cam.jpg" },
+{ name: "Rau muống", price: 8000, image: "images/raumuong.jpg", type: "Rau" },
+{ name: "Rau cải", price: 10000, image: "images/raucai.jpg", type: "Rau" },
+{ name: "Rau dền", price: 7000, image: "images/rauden.jpg", type: "Rau" },
+{ name: "Dưa hấu", price: 15000, image: "images/duahau.jpg", type: "Quả" },
+{ name: "Táo", price: 12000, image: "images/tao.jpg", type: "Quả" },
+{ name: "Cam", price: 11000, image: "images/cam.jpg", type: "Quả" }
 ];
 
 // Giỏ hàng
