@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cửa hàng Rau Quả Tươi</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Cửa hàng Rau Quả Tươi</h1>
+      <div class="header-actions">
+        <button id="viewCartBtn">🛒 Giỏ hàng (<span id="cartCount">0</span>)</button>
+        <button id="logoutBtn" class="logout-btn">Đăng xuất</button>
+      </div>
+    </header>
+
+    <div class="form-container">
+      <h3>Thêm / Sửa sản phẩm (Admin)</h3>
+      <input type="hidden" id="productId">
+      <input type="text" id="productName" placeholder="Tên sản phẩm">
+      <input type="number" id="productPrice" placeholder="Giá (VNĐ)">
+      <input type="text" id="productImage" placeholder="URL hình ảnh">
+      <input type="text" id="productType" placeholder="Loại (Rau hoặc Quả)">
+      <button onclick="saveProduct()">Lưu sản phẩm</button>
+    </div>
+
+    <h2>Danh sách sản phẩm</h2>
+    <div id="productList" class="product-list"></div>
+  </div>
+
+  <!-- Modal giỏ hàng -->
+  <div id="cartModal" class="cart-modal">
+    <div class="cart-content">
+      <h2>🛒 Giỏ hàng</h2>
+      <div id="cartItems"></div>
+      <h3 id="cartTotal"></h3>
+      <button onclick="closeCart()">Đóng</button>
+      <button onclick="checkout()" class="checkout-btn">Thanh toán</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
